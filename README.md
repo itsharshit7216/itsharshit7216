@@ -1,7 +1,7 @@
 # Harshit
 
 ## About Me
-I am a third-year Computer Science student at Lovely Professional University with a strong foundation in software development and problem solving. My primary expertise lies in Java, and I specialize in Machine Learning with a focus on building intelligent and data-driven applications.
+I am a fourth-year Computer Science student at Lovely Professional University with a strong foundation in software development and problem solving. My primary expertise lies in Java, and I specialize in Machine Learning with a focus on building intelligent and data-driven applications.
 
 I am continuously working on enhancing my technical skills and applying my knowledge to real-world projects.
 
