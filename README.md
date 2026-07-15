@@ -77,7 +77,7 @@ A productivity tool that analyzes LeetCode submissions, tracks coding progress, 
 ## 📫 Let's Connect
 
 - 📧 Email: harshit72162846@gmail.com
-- 💼 LinkedIn: https://linkedin.com/in/your-profile
+- 💼 LinkedIn: https://www.linkedin.com/in/harshit-947a5b40a/
 - 💻 GitHub: https://github.com/itsharshit7216
 
 I'm always interested in collaborating on innovative projects, contributing to open source, and connecting with developers who are passionate about technology and continuous learning.
