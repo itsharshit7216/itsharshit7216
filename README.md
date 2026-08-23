@@ -74,34 +74,6 @@ I’m particularly interested in **Machine Learning, Generative AI, NLP, AI-powe
 
 ---
 
-# 🚀 Featured Projects
-
-### 📊 WhatsApp Chat Analyzer
-
-A data analytics application that processes exported WhatsApp conversations to generate insights such as user activity, message statistics, emoji usage, word frequency, and timeline-based communication trends.
-
-**Tech-** Python, Pandas, NumPy, Data Analysis, Data Visualization
-
-### 🤖 LPU WhatsApp Food Ordering Engine
-
-A WhatsApp-based conversational food ordering system supporting **3,000+ menu items across 54 campus cafés**, featuring structured conversational navigation, persistent cart management, promo logic, UPI payment links, REST APIs, and Twilio webhook integration.
-
-**Tech-** Python, Flask, SQLite, Twilio API, REST API, Webhooks, UPI Payments, Render
-
-### 💳 Loan Prediction Model
-
-An end-to-end machine learning system for predicting loan approval outcomes using applicant financial and credit data, including model comparison, preprocessing pipelines, cross-validation, evaluation, and Flask-based REST API inference.
-
-**Tech-** Python, Scikit-learn, Pandas, NumPy, Flask, Joblib, REST API
-
-### 📈 AI Investment Research Agent
-
-An AI-powered investment research platform integrating **Groq LLM** with real-time stock market data to generate explainable insights, SWOT analysis, risk assessment, investment scores, and financial outlooks.
-
-**Tech-** Next.js, TypeScript, Tailwind CSS, Groq LLM, Finnhub API, JSON, Vercel
-
----
-
 # 🌱 Currently Focused On
 
 * **Machine Learning & Generative AI**
