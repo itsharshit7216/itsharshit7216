@@ -1,83 +1,131 @@
-# Hi there, I'm Harshit 👋
+# 👋 Hi, I'm Harshit
 
-## 🚀 About Me
+### B.Tech CSE Student • Machine Learning Developer • AI/ML Engineer
 
-I'm a fourth-year **Computer Science and Engineering** student at **Lovely Professional University**, specializing in **Artificial Intelligence and Machine Learning**. I enjoy building software that combines strong engineering principles with intelligent, data-driven solutions.
+<p align="center">
+  <img src="https://github.com/amandewatnitrr/amandewatnitrr/raw/main/header_.png" alt="Header" width="100%">
+</p>
 
-My primary programming language is **Java**, and I have a solid foundation in **Data Structures & Algorithms**, object-oriented programming, and software development. Alongside machine learning, I'm passionate about developing practical applications that solve real-world problems and continuously expanding my technical expertise.
-
-I believe in writing clean, efficient, and scalable code while constantly learning new technologies and improving my problem-solving skills.
-
----
-
-## 💻 Technical Skills
-
-### Programming Languages
-
-- Java
-- Python
-- SQL
-
-### Core Computer Science
-
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Problem Solving
-
-### Machine Learning
-
-- Supervised & Unsupervised Learning
-- Data Analysis & Visualization
-- Model Development and Evaluation
-
-### Development
-
-- Git & GitHub
-- Software Development
-- Frontend Development (Learning)
+<p align="center">
+  <a href="https://www.linkedin.com/in/harshit-947a5b40a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="https://github.com/itsharshit7216">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
 
 ---
 
-## 🚀 Projects
+### 🤖 Machine Learning • Generative AI • Software Development
 
-### 📊 WhatsApp Chat Analysis
+I’m a fourth-year **Computer Science and Engineering student** specializing in **Artificial Intelligence and Machine Learning**. I enjoy building practical, data-driven applications and turning machine learning concepts into real-world solutions.
 
-A data analytics application that extracts meaningful insights from exported WhatsApp chats, including user activity, message statistics, emoji analysis, word frequency, and timeline visualizations.
+My primary programming language is **Java**, with a strong foundation in **Data Structures & Algorithms, OOP, DBMS, SQL, and problem solving**. I also work with **Python and Machine Learning** to build intelligent applications and experiment with AI-driven solutions.
 
-### 💡 Code Explainer
-
-An AI-powered application that simplifies source code by generating easy-to-understand explanations, making complex code more accessible for learners and developers.
-
-### 📈 LeetCode Analyzer
-
-A productivity tool that analyzes LeetCode submissions, tracks coding progress, visualizes performance metrics, and helps identify areas for improvement.
+I’m particularly interested in **Machine Learning, Generative AI, NLP, AI-powered applications, and scalable software systems**.
 
 ---
 
-## 🌱 Currently Learning
+# 🛠️ Technical Skills
 
-- Advanced Java Development
-- Frontend Development
-- Scalable Software Systems
-- Machine Learning Applications
-- Software Engineering Best Practices
+### 💻 Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,mysql" />
+</p>
+
+### 🤖 Machine Learning & AI
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
+</p>
+
+**Machine Learning • NLP • Generative AI • LLMs • Model Development • Model Evaluation**
+
+### 📊 Data & Analytics
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="50" height="50"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="50" height="50"/>
+</p>
+
+**Pandas • NumPy • Data Preprocessing • Data Analysis • Data Visualization • SQL**
+
+**Data Preprocessing • Data Analysis • Data Visualization**
+
+### 🌐 Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,nodejs,nextjs,html,css" />
+</p>
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
+
+### 🛠️ Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ---
 
-## 🎯 Interests
+# 🚀 Featured Projects
 
-- Artificial Intelligence & Machine Learning
-- Software Development
-- Scalable System Design
-- Backend Engineering
-- Problem Solving
+### 📊 WhatsApp Chat Analyzer
+
+A data analytics application that processes exported WhatsApp conversations to generate insights such as user activity, message statistics, emoji usage, word frequency, and timeline-based communication trends.
+
+**Tech-** Python, Pandas, NumPy, Data Analysis, Data Visualization
+
+### 🤖 LPU WhatsApp Food Ordering Engine
+
+A WhatsApp-based conversational food ordering system supporting **3,000+ menu items across 54 campus cafés**, featuring structured conversational navigation, persistent cart management, promo logic, UPI payment links, REST APIs, and Twilio webhook integration.
+
+**Tech-** Python, Flask, SQLite, Twilio API, REST API, Webhooks, UPI Payments, Render
+
+### 💳 Loan Prediction Model
+
+An end-to-end machine learning system for predicting loan approval outcomes using applicant financial and credit data, including model comparison, preprocessing pipelines, cross-validation, evaluation, and Flask-based REST API inference.
+
+**Tech-** Python, Scikit-learn, Pandas, NumPy, Flask, Joblib, REST API
+
+### 📈 AI Investment Research Agent
+
+An AI-powered investment research platform integrating **Groq LLM** with real-time stock market data to generate explainable insights, SWOT analysis, risk assessment, investment scores, and financial outlooks.
+
+**Tech-** Next.js, TypeScript, Tailwind CSS, Groq LLM, Finnhub API, JSON, Vercel
 
 ---
 
-## 📫 Let's Connect
+# 🌱 Currently Focused On
 
-- 📧 Email: harshit72162846@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/harshit-947a5b40a/
-- 💻 GitHub: https://github.com/itsharshit7216
+* **Machine Learning & Generative AI**
+* **NLP and intelligent applications**
+* **Advanced Java & DSA**
+* **SQL and database systems**
+* **MLOps and ML deployment**
 
-I'm always interested in collaborating on innovative projects, contributing to open source, and connecting with developers who are passionate about technology and continuous learning.
+---
+
+# 🎯 Areas of Interest
+
+**Artificial Intelligence & Machine Learning**
+**Generative AI & LLM Applications**
+**Natural Language Processing**
+**Software Engineering**
+**Problem Solving & Algorithms**
+
+---
+
+# 📫 Let's Connect
+
+📧 **Email:** [harshit72162846@gmail.com](mailto:harshit72162846@gmail.com)
+💼 **LinkedIn:** https://www.linkedin.com/in/harshit-947a5b40a/
+💻 **GitHub:** https://github.com/itsharshit7216
+
+> *Building, learning, experimenting, and turning ideas into working AI-powered solutions.*
